@@ -1,7 +1,7 @@
 source "https://rubygems.org"
 
 gem "rails", "8.1.4.1"
-gem "pg", "~> 1.5"
+gem "pg", "~> 1.7"
 gem "puma", ">= 5.0"
 gem "bcrypt", "~> 3.1"
 
